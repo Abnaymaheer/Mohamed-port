@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nada 3D Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Header + Navbar -->
+<header class="header">
+  <nav class="navbar container">
+    <div class="logo">Mohamed<span>UX</span></div>
+    
+    <!-- Toggle Button (Mobile) -->
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+    
+    <!-- Links -->
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+  <!-- Hero Section -->
+  <section class="hero container" id="home">
+    <div class="hero-text">
+      <h1>⚡️ Hi, Im Mohamed</h1>
+      <p>Front-End Developer with a 3D creative touch.</p>
+      <a href="#projects" class="btn-hero">View My Work</a>
+    </div>
+
+  </section>
+<model-viewer src="/mohamed-portfolio/stylized_flying_bee_bird_rigged 2.glb" id="bee-3d" autoplay></model-viewer>
+  
+  
+  
+  
+  <!-- About Me Section -->
+<section class="about section" id="about">
+  <div class="container about-container">
+    <div class="about-img">
+      <img src="hero-image" alt="About Me">
+    </div>
+    <div class="about-text">
+      <h2>About <span>Me</span></h2>
+      <p>
+        I'm a passionate Front-End Developer who loves building 3D websites that stand out.
+        My work blends elegant UI with modern technologies like Three.js and WebGL.
+      </p>
+      <div class="about-icons">
+        <i class="fab fa-html5"></i>
+        <i class="fab fa-css3-alt"></i>
+        <i class="fab fa-js"></i>
+        <i class="fab fa-react"></i>
+        <i class="fas fa-cube"></i>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Skills Section -->
+<section class="skills section" id="skills">
+  <div class="container">
+    <h2 class="section-title" id="skills-title">My <span>Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card" data-tilt>
+        <i class="fab fa-html5 tilt"></i>
+        <h3>HTML5</h3>
+      </div>
+      <div class="skill-card tilt" data-tilt>
+        <i class="fab fa-css3-alt"></i>
+        <h3>CSS3</h3>
+      </div>
+      <div class="skill-card tilt" data-tilt>
+        <i class="fab fa-js"></i>
+        <h3>JavaScript</h3>
+      </div>
+      <div class="skill-card tilt" data-tilt>
+        <i class="fab fa-react"></i>
+        <h3>React</h3>
+      </div>
+      <div class="skill-card tilt" data-tilt>
+        <i class="fas fa-cube"></i>
+        <h3>Three.js</h3>
+      </div>
+      <div class="skill-card tilt" data-tilt>
+        <i class="fas fa-palette"></i>
+        <h3>UI Design</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <h2 class="section-title portfolio-title">My Projects</h2>
+  
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="web">Websites</button>
+    <button class="filter-btn" data-category="app">Apps</button>
+    <button class="filter-btn" data-category="design">Design</button>
+  </div>
+  
+  <div class="projects-container">
+    <!-- Website Project -->
+    <div class="project-card" data-category="web">
+      <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg" alt="Project Web">
+      <div class="card-content">
+        <i class="fas fa-code"></i>
+        <h3>Modern Website</h3>
+      </div>
+    </div>
+    
+    <!-- App Project -->
+    <div class="project-card" data-category="app">
+      <img src="https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg" alt="Project App">
+      <div class="card-content">
+        <i class="fas fa-mobile-alt"></i>
+        <h3>Mobile App</h3>
+      </div>
+    </div>
+    
+    <!-- Design Project 1 -->
+    <div class="project-card" data-category="design">
+      <img src="https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg" alt="Design Project">
+      <div class="card-content">
+        <i class="fas fa-pencil-ruler"></i>
+        <h3>UI Design</h3>
+      </div>
+    </div>
+    
+    <!-- Design Project 2 -->
+    <div class="project-card" data-category="design">
+      <img src="https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg" alt="Design Project">
+      <div class="card-content">
+        <i class="fas fa-palette"></i>
+        <h3>Creative Concept</h3>
+      </div>
+    </div>
+    
+    <!-- Website Project 2 -->
+    <div class="project-card" data-category="web">
+      <img src="https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg" alt="Website 2">
+      <div class="card-content">
+        <i class="fas fa-laptop-code"></i>
+        <h3>Landing Page</h3>
+      </div>
+    </div>
+    
+    <!-- App Project 2 -->
+    <div class="project-card" data-category="app">
+      <img src="https://images.pexels.com/photos/1181315/pexels-photo-1181315.jpeg" alt="App 2">
+      <div class="card-content">
+        <i class="fas fa-tablet-alt"></i>
+        <h3>Tablet App</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="services-clean" id="services">
+  <h2 class="section-title">My Services</h2>
+  <div class="services-boxes">
+    <!-- Box 1 -->
+    <div class="service-card">
+      <i class="fas fa-laptop-code"></i>
+      <h3>Web Development</h3>
+      <p>Building modern and responsive websites.</p>
+    </div>
+    
+    <!-- Box 2 -->
+    <div class="service-card">
+      <i class="fas fa-palette"></i>
+      <h3>UI/UX Design</h3>
+      <p>Creative interfaces and smooth user experiences.</p>
+    </div>
+    
+    <!-- Box 3 -->
+    <div class="service-card">
+      <i class="fas fa-mobile-alt"></i>
+      <h3>Mobile Apps</h3>
+      <p>Cross-platform apps for Android & iOS.</p>
+    </div>
+    
+    <!-- Box 4 -->
+    <div class="service-card">
+      <i class="fas fa-search"></i>
+      <h3>SEO Optimization</h3>
+      <p>Improving site visibility in search engines.</p>
+    </div>
+  </div>
+</section>
+
+<section class="achievements" id="achievements">
+  <h2 class="section-title">Achievements & Awards</h2>
+  <div class="achievements-grid">
+    <!-- Card 1 -->
+    <div class="achievement-card">
+      <i class="fas fa-trophy"></i>
+      <h3>Top Web Developer</h3>
+      <p>Awarded by XYZ Platform in 2024 for outstanding project delivery.</p>
+    </div>
+    
+    <!-- Card 2 -->
+    <div class="achievement-card">
+      <i class="fas fa-certificate"></i>
+      <h3>UI/UX Design Master</h3>
+      <p>Certified by DesignHub for advanced user interface creation.</p>
+    </div>
+    
+    <!-- Card 3 -->
+    <div class="achievement-card">
+      <i class="fas fa-medal"></i>
+      <h3>100+ Projects Completed</h3>
+      <p>Completed over 100 successful web and mobile applications.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="pricing" id="pricing">
+  <h2 class="section-title">Pricing Plans</h2>
+  <div class="pricing-cards">
+    <!-- Plan 1 -->
+    <div class="pricing-card">
+      <i class="fas fa-code"></i>
+      <h3>Basic</h3>
+      <p class="price">$99</p>
+      <ul class="features">
+        <li><i class="fas fa-check"></i> Landing Page</li>
+        <li><i class="fas fa-laptop-code"></i> Responsive Design</li>
+        <li><i class="fas fa-wrench"></i> Basic Maintenance</li>
+      </ul>
+      <a href="#" class="btn">Select</a>
+    </div>
+    
+    <!-- Plan 2 -->
+    <div class="pricing-card">
+      <i class="fas fa-code-branch"></i>
+      <h3>Standard</h3>
+      <p class="price">$199</p>
+      <ul class="features">
+        <li><i class="fas fa-globe"></i> Full Website</li>
+        <li><i class="fas fa-mobile-alt"></i> Mobile Optimization</li>
+        <li><i class="fas fa-headset"></i> Support 24/7</li>
+      </ul>
+      <a href="#" class="btn">Select</a>
+    </div>
+    
+    <!-- Plan 3 -->
+    <div class="pricing-card">
+      <i class="fas fa-terminal"></i>
+      <h3>Pro</h3>
+      <p class="price">$399</p>
+      <ul class="features">
+        <li><i class="fas fa-database"></i> Backend Development</li>
+        <li><i class="fas fa-shield-alt"></i> Security Setup</li>
+        <li><i class="fas fa-rocket"></i> Performance Boost</li>
+      </ul>
+      <a href="#" class="btn">Select</a>
+    </div>
+    
+    <!-- Plan 4 -->
+    <div class="pricing-card">
+      <i class="fas fa-cogs"></i>
+      <h3>Custom</h3>
+      <p class="price">Contact</p>
+      <ul class="features">
+        <li><i class="fas fa-puzzle-piece"></i> Custom Features</li>
+        <li><i class="fas fa-user-cog"></i> Full Support</li>
+        <li><i class="fas fa-comments"></i> Free Consultation</li>
+      </ul>
+      <a href="#" class="btn">Contact Us</a>
+    </div>
+  </div>
+</section>
+<section class="contact-section" id="contact">
+  <div class="container">
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-subtitle">Feel free to reach out for collaborations or just a friendly hello 👋</p>
+    
+    <form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form">
+      <div class="input-icon">
+        <i class="fas fa-user"></i>
+        <input type="text" name="name" placeholder="Your Name" required>
+      </div>
+      
+      <div class="input-icon">
+        <i class="fas fa-envelope"></i>
+        <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+      
+      <div class="input-icon textarea-icon">
+        <i class="fas fa-comment-dots"></i>
+        <textarea name="message" rows="6" placeholder="Your Message..." required></textarea>
+      </div>
+      
+      <button type="submit" class="send-btn">
+        <i class="fas fa-paper-plane"></i> Send Message
+      </button>
+    </form>
+    
+    <div class="contact-icons">
+      <a href="mailto:youremail@example.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://wa.me/yourwhatsapplink" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://linkedin.com/in/yourprofile" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+</section>
+
+  <section class="ai-chat" id="ai-chat">
+  <div class="chat-container">
+    <div class="chat-header">
+      🤖 MohamedBot
+    </div>
+    <div class="chat-messages" id="chat-messages">
+      <div class="bot-message">Hello! 👋 I'm MohamedBot. Ask me anything about Mohamed!</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Type your message..." />
+      <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+</section>
+  
+<footer class="footer">
+  <div class="footer-container">
+    <h2 class="footer-logo">Mohamed Amine</h2>
+    
+    <ul class="footer-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    
+    <div class="footer-social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    
+    <p class="footer-copyright">
+      &copy; 2025 Mohamed. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+
+  
+  
+  <script src="script.js"></script>
+
+</body>
+</html>
